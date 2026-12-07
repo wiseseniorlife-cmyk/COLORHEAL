@@ -1,0 +1,8 @@
+# 주문/발주 파일에는 고객 개인정보가 들어 있습니다. 저장소(공개)에 올리지 마세요.
+*.xlsx
+*.xls
+*.csv
+!tests/fixtures/*
+__pycache__/
+.pytest_cache/
+.env
